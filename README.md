@@ -1,15 +1,17 @@
-# CCMS Hosting — Claude plugin marketplace (DISCORDsimple)
+# CCMS Hosting — Claude plugin marketplace (CHATsimple)
+
+CHATsimple was formerly called DISCORDsimple. The plugin, marketplace repository and environment variable names keep the old name so existing installs keep working.
 
 This repository is the public **Claude Code plugin marketplace** for
-[CCMS Hosting](https://ccmssolutions.com)'s **DISCORDsimple** product. It
+[CCMS Hosting](https://ccmssolutions.com)'s **CHATsimple** product. It
 contains plugin packaging only — no server code, no secrets. Plugins here
 connect Claude to services that CCMS operates.
 
 ## Plugins
 
-### DISCORDsimple — Discord Announcements Connector
+### CHATsimple — Discord Connector
 Let Claude post announcements and briefs to your Discord channels through
-**DISCORDsimple**, a multi-tenant remote MCP server operated by CCMS Hosting —
+**CHATsimple**, a multi-tenant remote MCP server operated by CCMS Hosting —
 new support emails, project-management alerts, scheduled morning briefs,
 whatever your Claude is asked to announce. Claude can list your channels, post
 text or rich embeds, and read recent channel history to avoid double-announcing.
@@ -17,12 +19,12 @@ text or rich embeds, and read recent channel history to avoid double-announcing.
 the service.
 
 **Pricing:** Free is 1 server, 2 channels, and 50 actions per month; Pro is
-$9/month for up to 10 servers, unlimited channels, rich embeds, and 5,000
+$12/month or $120/year for up to 10 servers, unlimited channels, rich embeds, and 5,000
 actions per month. An action is one tool call (list, read, or post).
 
 → Plugin docs: [`plugins/discordsimple-connector/README.md`](plugins/discordsimple-connector/README.md)
 → Product page and setup guide: <https://discordsimple.ccmssolutions.com> · <https://discordsimple.ccmssolutions.com/setup-guide>
-→ Account, plans, and API keys: <https://account.ccmssolutions.com>
+→ Account, plans, and connection keys: <https://account.ccmssolutions.com>
 
 ## Quick install
 
@@ -31,20 +33,20 @@ actions per month. An action is one tool call (list, read, or post).
 /plugin install discordsimple-connector@ccms-hosting
 ```
 
-Then set your API key (a `csk_…` key from **API Keys** in your account at
+Then set your connection key (a `csk_…` key from **Connections** in your account at
 [account.ccmssolutions.com](https://account.ccmssolutions.com)) as an
 environment variable:
 
 ```
 DISCORDSIMPLE_CONNECTOR_KEY = csk_…
-DISCORDSIMPLE_MCP_URL       = https://discordsimple-mcp.ccmssolutions.com/mcp   (optional; this is the built-in default)
+DISCORDSIMPLE_MCP_URL       = https://chatsimple-mcp.ccmssolutions.com/mcp   (optional; this is the built-in default)
 ```
 
 Restart Claude Code. Any other MCP client that can send an
 `Authorization: Bearer` header can connect to
-`https://discordsimple-mcp.ccmssolutions.com/mcp` with the same key. (The
-custom-connector flows in Claude Desktop and claude.ai expect OAuth and are not
-supported yet.)
+`https://chatsimple-mcp.ccmssolutions.com/mcp` with the same key. Claude and
+ChatGPT custom connectors need no key: add that address and sign in with your
+CCMS Account.
 
 Full setup, tool reference, plan limits, and troubleshooting are in the
 [plugin README](plugins/discordsimple-connector/README.md).
@@ -67,7 +69,7 @@ Details: [SECURITY.md](SECURITY.md).
 
 ```
 .claude-plugin/marketplace.json              # marketplace manifest
-plugins/discordsimple-connector/             # the DISCORDsimple plugin
+plugins/discordsimple-connector/             # the CHATsimple plugin
   .claude-plugin/plugin.json
   .mcp.json                                  # remote MCP server pointer (no secrets)
   README.md                                  # full setup, tools, plan limits, troubleshooting
@@ -78,7 +80,7 @@ docs/
 SECURITY.md                                  # security overview
 ```
 
-The DISCORDsimple service itself is operated by CCMS Hosting and is not part of
+The CHATsimple service itself is operated by CCMS Hosting and is not part of
 this repository.
 
 ## Versioning & changelog
@@ -99,7 +101,7 @@ is the source of truth.
 - [Acceptable Use Policy](docs/ACCEPTABLE-USE.md)
 - [Security overview](SECURITY.md)
 
-DISCORDsimple is an independent product of CCMS Hosting and is not affiliated
+CHATsimple is an independent product of CCMS Hosting and is not affiliated
 with, endorsed by, or sponsored by Discord Inc. "Discord" is a trademark of
 Discord Inc.
 

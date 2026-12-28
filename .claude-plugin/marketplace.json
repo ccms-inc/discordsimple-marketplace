@@ -15,9 +15,9 @@
     {
       "name": "discordsimple-connector",
       "source": "./plugins/discordsimple-connector",
-      "displayName": "DISCORDsimple — Discord Announcements Connector",
-      "version": "1.0.1",
-      "description": "Let Claude post announcements and briefs to your Discord channels through DISCORDsimple, a multi-tenant remote MCP server operated by CCMS Hosting. List your channels, post text or rich embeds, and read recent history to avoid double-announcing. @everyone and role pings are disabled; message content is not stored. Free: 1 server, 2 channels, 50 actions/month. Pro: $9/month for up to 10 servers, unlimited channels, embeds, 5,000 actions/month.",
+      "displayName": "CHATsimple — Discord Connector",
+      "version": "1.0.2",
+      "description": "Let Claude post announcements and briefs to your Discord channels through CHATsimple, a multi-tenant remote MCP server operated by CCMS Hosting. List your channels, post text or rich embeds, and read recent history to avoid double-announcing. @everyone and role pings are disabled; message content is not stored. Free: 1 server, 2 channels, 50 actions/month. Pro: $12/month or $120/year for up to 10 servers, unlimited channels, embeds, 5,000 actions/month.",
       "author": {
         "name": "CCMS Hosting (Joe Charnin)",
         "email": "support@ccmssolutions.com"

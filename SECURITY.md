@@ -1,12 +1,12 @@
-# Security overview — DISCORDsimple
+# Security overview — CHATsimple
 
-DISCORDsimple posts messages into your Discord server on your behalf, so
+CHATsimple posts messages into your Discord server on your behalf, so
 security is central to how it's built. This page summarizes the posture for
 users of the connector.
 
 ## How your account is protected
 
-- **Per-tenant isolation.** DISCORDsimple is multi-tenant: your servers,
+- **Per-tenant isolation.** CHATsimple is multi-tenant: your servers,
   channels, and API keys are scoped to your account and enforced on every
   request. One account can never post to, or read from, another account's
   channels.
@@ -42,9 +42,9 @@ If it may have been exposed, rotate it immediately at
 
 ## Scope
 
-In scope for security reports: this packaging repository, the DISCORDsimple
+In scope for security reports: this packaging repository, the CHATsimple
 portal (`https://discordsimple.ccmssolutions.com`), and the MCP endpoint
-(`https://discordsimple-mcp.ccmssolutions.com`). Discord itself and Anthropic's
+(`https://chatsimple-mcp.ccmssolutions.com`). Discord itself and Anthropic's
 services are out of scope — report issues with those to their respective
 programs.
 
